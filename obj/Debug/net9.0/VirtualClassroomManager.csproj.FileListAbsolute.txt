@@ -1,0 +1,14 @@
+C:\Users\kaavi\VirtualClassroomManager\bin\Debug\net9.0\VirtualClassroomManager.exe
+C:\Users\kaavi\VirtualClassroomManager\bin\Debug\net9.0\VirtualClassroomManager.deps.json
+C:\Users\kaavi\VirtualClassroomManager\bin\Debug\net9.0\VirtualClassroomManager.runtimeconfig.json
+C:\Users\kaavi\VirtualClassroomManager\bin\Debug\net9.0\VirtualClassroomManager.dll
+C:\Users\kaavi\VirtualClassroomManager\bin\Debug\net9.0\VirtualClassroomManager.pdb
+C:\Users\kaavi\VirtualClassroomManager\obj\Debug\net9.0\VirtualClassroomManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kaavi\VirtualClassroomManager\obj\Debug\net9.0\VirtualClassroomManager.AssemblyInfoInputs.cache
+C:\Users\kaavi\VirtualClassroomManager\obj\Debug\net9.0\VirtualClassroomManager.AssemblyInfo.cs
+C:\Users\kaavi\VirtualClassroomManager\obj\Debug\net9.0\VirtualClassroomManager.csproj.CoreCompileInputs.cache
+C:\Users\kaavi\VirtualClassroomManager\obj\Debug\net9.0\VirtualClassroomManager.dll
+C:\Users\kaavi\VirtualClassroomManager\obj\Debug\net9.0\refint\VirtualClassroomManager.dll
+C:\Users\kaavi\VirtualClassroomManager\obj\Debug\net9.0\VirtualClassroomManager.pdb
+C:\Users\kaavi\VirtualClassroomManager\obj\Debug\net9.0\VirtualClassroomManager.genruntimeconfig.cache
+C:\Users\kaavi\VirtualClassroomManager\obj\Debug\net9.0\ref\VirtualClassroomManager.dll
